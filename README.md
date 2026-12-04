@@ -9,4 +9,4 @@ Site estático (HTML, CSS e JS puros), pronto para a Vercel. Não precisa de bui
 
 ## Pendências antes de anunciar
 - **Checkout (em dólar):** cole a URL HTTPS em `CHECKOUT_URL`, no `site.js`. Os botões com `data-checkout` passam a usar esse link e repassam as UTMs do anúncio. Enquanto estiver vazio, eles rolam até a oferta.
-- **Meta Pixel:** no `<head>` do `index.html`, troque `SEU_PIXEL_ID` pelo ID do pixel deste produto.
+- **Meta Pixel:** já instalado (ID 1111170788636830), com PageView e o evento CliqueCheckout nos botões de compra.
