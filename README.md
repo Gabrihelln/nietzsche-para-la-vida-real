@@ -8,5 +8,5 @@ Site estático (HTML, CSS e JS puros), pronto para a Vercel. Não precisa de bui
 3. Clique em **Deploy**. Cada push na branch `main` publica de novo sozinho.
 
 ## Pendências antes de anunciar
-- **Checkout (em dólar):** cole a URL HTTPS em `CHECKOUT_URL`, no `site.js`. Os botões com `data-checkout` passam a usar esse link e repassam as UTMs do anúncio. Enquanto estiver vazio, eles rolam até a oferta.
+- **Checkout:** Kiwify (https://pay.kiwify.com/fbQIJ5o), em `CHECKOUT_URL` no `site.js`. Só o botão da seção da oferta vai ao checkout (com as UTMs do anúncio); os outros rolam até a oferta.
 - **Meta Pixel:** já instalado (ID 1111170788636830), com PageView e o evento CliqueCheckout nos botões de compra.

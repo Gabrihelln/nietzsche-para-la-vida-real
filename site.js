@@ -22,7 +22,7 @@ stage.addEventListener("pointerleave", resetTilt);
 motion.addEventListener("change", resetTilt);
 
 // Link del checkout: cámbialo aquí y todos los botones de compra (con data-checkout) pasan a usar la nueva dirección.
-const CHECKOUT_URL = ""; // PEGA AQUÍ el link del checkout (ej.: https://pay.wiapy.com/...)
+const CHECKOUT_URL = "https://pay.kiwify.com/fbQIJ5o"; // Checkout Kiwify (solo el botón de la sección de la oferta)
 
 // Pasa al checkout los parámetros que vinieron del anuncio (UTM, fbclid, etc.) para no perder el rastreo.
 function linkCheckout() {
@@ -38,7 +38,7 @@ if (CHECKOUT_URL.startsWith("https://")) {
 }
 
 
-// Cuenta en Meta quién hizo clic para ir al checkout. Evento propio para no duplicar el InitiateCheckout que Wiapy ya envía.
+// Cuenta en Meta quién hizo clic para ir al checkout. Evento propio para no duplicar el InitiateCheckout que el checkout ya envía.
 document.querySelectorAll("a[data-checkout]").forEach(link => {
   link.addEventListener("click", () => {
     if (typeof fbq === "function") fbq("trackCustom", "CliqueCheckout");
