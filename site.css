@@ -39,3 +39,4 @@ article[id]{scroll-margin-top:20px}article:target .art{outline:2px solid #a28956
 /* 2 colunas */
 #libros .grid,.bonus .grid{grid-template-columns:repeat(2,1fr)}
 @media(max-width:520px){#libros .grid,.bonus .grid{gap:28px 14px;margin-top:24px}#libros .art,.bonus .art{padding:16px 10px}#libros .art img.book,.bonus .art img.book{width:100%;max-width:130px}#libros h3,.bonus h3{font-size:18px}}
+.bprice{margin:2px 0 8px;font-size:15px;color:#8a7d6e}.bprice s{text-decoration-thickness:2px;text-decoration-color:#b5452f}.bprice b{color:#2f7a4b;letter-spacing:.06em;font-size:13px;margin-left:6px}
