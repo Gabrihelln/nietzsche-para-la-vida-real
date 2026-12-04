@@ -35,3 +35,7 @@ article[id]{scroll-margin-top:20px}article:target .art{outline:2px solid #a28956
 .real figcaption{font-size:12px;color:#6b6055;margin-top:6px}
 @media(max-width:800px){.bonus .grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.bonus .grid{grid-template-columns:1fr 1fr;gap:24px 14px}.bonus article h3{font-size:18px}.bonus .desc{display:none}.real{grid-template-columns:1fr 1fr 1fr;gap:8px}.real figcaption{font-size:10px}}
+
+/* 2 colunas */
+#libros .grid,.bonus .grid{grid-template-columns:repeat(2,1fr)}
+@media(max-width:520px){#libros .grid,.bonus .grid{gap:28px 14px;margin-top:24px}#libros .art,.bonus .art{padding:16px 10px}#libros .art img.book,.bonus .art img.book{width:100%;max-width:130px}#libros h3,.bonus h3{font-size:18px}}
