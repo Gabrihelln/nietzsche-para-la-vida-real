@@ -34,13 +34,16 @@ const ideal=[
   ['Prefieres algo práctico e ilustrado','Sin lenguaje de universidad: lectura corta, con ejemplos y ejercicios para la semana.']];
 const receber=[
   ['6 Libros Digitales Ilustrados','Trabajo, Relaciones, La opinión de los demás, Sufrimiento, Disciplina y Sentido.'],
-  ['Cuaderno “Llega a Ser Quien Eres”','42 días de práctica en seis módulos, uno para cada libro.'],
+  ['Seis Preguntas de Tu Vida','Trabajo, amor, opinión ajena, dolor, disciplina y sentido, una por libro.'],
   ['Escenas Reales de Su Vida','Quién fue Nietzsche, qué enfrentó y qué sigue enseñando hoy.'],
   ['Frases con Fuente','Cada cita con la obra de origen, sin frases falsas de internet.'],
   ['Desafío Práctico de 7 Días','Un desafío al final de cada volumen para llevar la lectura a la práctica.'],
   ['Lectura en el Celular o la Computadora','Archivos en PDF para leer en el celular, la tablet o la computadora, o para imprimir.']];
-const base=['6 libros digitales ilustrados','Trabajo, Relaciones, La opinión de los demás, Sufrimiento, Disciplina y Sentido','Cuaderno “Llega a ser quien eres” de 42 días','Escenas reales, fotos de época y frases con fuente','Desafío práctico de 7 días en cada volumen','PDF para leer en el celular, la tablet o la computadora','Acceso inmediato en tu correo','Pago único, sin mensualidades'];
+const base=['6 libros digitales ilustrados','Trabajo, Relaciones, La opinión de los demás, Sufrimiento, Disciplina y Sentido','Escenas reales, fotos de época y frases con fuente','Desafío práctico de 7 días en cada volumen','PDF para leer en el celular, la tablet o la computadora','Acceso inmediato en tu correo','Pago único, sin mensualidades'];
 const bonus=[
+  {img:'capa-6',v:0,t:'Cuaderno “Llega a Ser Quien Eres”: 42 Días de Práctica',short:'Cuaderno “Llega a ser quien eres” (42 días)',
+   d:'Una página por día, en seis módulos, uno para cada libro. Cada día tiene una tarea corta y cuatro campos: lo que hiciste, lo que notaste, una frase para guardar y cuánto fuiste tú mismo hoy.',
+   c:['42 días de práctica en 6 módulos','Evaluación al inicio y al final','Llénalo en el PDF o imprímelo']},
   {img:'bonus-1',v:7,t:'El Ritual Matutino de 10 Minutos',short:'El Ritual Matutino de 10 minutos',
    d:'Cinco pasos para empezar el día eligiendo, antes de que el celular elija por ti: la ventana, la pregunta, el cuerpo, la elección y la frase del día.',
    c:['5 pasos y versión de 3 minutos','Ficha para imprimir','Registro de 30 días']},
@@ -59,7 +62,7 @@ const faq=[
   ['¿El material es físico o digital? ¿Puedo leerlo en el celular?','Es 100% digital. Los libros son PDF para leer en el celular, la tablet o la computadora, y también puedes imprimir las páginas del cuaderno para llenarlas a mano.'],
   ['¿Necesito haber leído filosofía?','No. Los libros están hechos para quien nunca leyó a Nietzsche. Cada volumen explica el contexto, y el Glosario Ilustrado del Plan Completo explica los términos más difíciles.'],
   ['¿Son traducciones de las obras de Nietzsche?','No. Son guías contemporáneas escritas en español, con su historia, las ideas explicadas y ejercicios para la vida de hoy. Las citas son fragmentos cortos, siempre con la obra de origen.'],
-  ['¿Cuál es la diferencia entre el Plan Básico y el Plan Completo?','El Plan Básico tiene los 6 libros y el Cuaderno de 42 días. El Plan Completo suma 4 bonos: el Ritual Matutino, las 50 frases explicadas, el Glosario Ilustrado y el Mapa de las Creencias, por solo US$ 5 más.'],
+  ['¿Cuál es la diferencia entre el Plan Básico y el Plan Completo?','El Plan Básico tiene los 6 libros ilustrados. El Plan Completo suma 5 bonos: el Cuaderno “Llega a ser quien eres” de 42 días, el Ritual Matutino, las 50 frases explicadas, el Glosario Ilustrado y el Mapa de las Creencias, por solo US$ 5 más.'],
   ['¿Cómo recibo el material?','En cuanto se confirma el pago, el acceso llega al correo que pusiste en la compra. El precio está en dólares y tu banco hace la conversión a tu moneda.'],
   ['¿Puedo comprar desde mi país?','Sí. Funciona desde cualquier país de América Latina, con tarjeta de crédito o débito.'],
   ['¿Cómo funciona la garantía?','Tienes 7 días para conocer el material. Si no te gusta, solo pide el reembolso por correo dentro de ese plazo y te devolvemos todo el dinero.']];
@@ -72,7 +75,7 @@ $('#feat').innerHTML=feat.map(([i,t,d])=>`<div class="card">${svg(i)}<h3>${t}</h
 $('#benef').innerHTML=benef.map(([b,t])=>`<li><b>${b}</b> ${t}</li>`).join('');
 $('#ideal').innerHTML=ideal.map(([t,d])=>`<div><i>✓</i><h3>${t}</h3><p>${d}</p></div>`).join('');
 $('#receber').innerHTML=receber.map(([b,t])=>`<li><b>${b}</b><br>${t}</li>`).join('');
-$('#bonus').innerHTML=bonus.map((b,n)=>`<article class="b"><span class="num">Bono 0${n+1}</span><img class="cover" src="assets/${b.img}-400.webp" alt="${b.t}"><h3>${b.t}</h3><p>${b.d}</p><ul class="checks">${b.c.map(x=>`<li>${x}</li>`).join('')}</ul><footer><span><s>US$ ${b.v}</s> Gratis en el</span> <b>Plan completo</b></footer></article>`).join('');
+$('#bonus').innerHTML=bonus.map((b,n)=>`<article class="b"><span class="num">Bono 0${n+1}</span><img class="cover" src="assets/${b.img}-400.webp" alt="${b.t}"><h3>${b.t}</h3><p>${b.d}</p><ul class="checks">${b.c.map(x=>`<li>${x}</li>`).join('')}</ul><footer><span>${b.v?`<s>US$ ${b.v}</s> Gratis en el`:'Incluido en el'}</span> <b>Plan completo</b></footer></article>`).join('');
 document.querySelectorAll('[data-list=base]').forEach(u=>u.innerHTML=base.map(x=>`<li>${x}</li>`).join(''));
 $('#semBonus').innerHTML=bonus.map(b=>`<li>${b.short}</li>`).join('');
 $('#comBonus').innerHTML=bonus.map((b,n)=>`<li><b>Bono 0${n+1}:</b> ${b.short}</li>`).join('');
