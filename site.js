@@ -81,7 +81,7 @@ $('#faq').innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p
 
 // Links del checkout (Kiwify).
 const CHECKOUT = {
-  basico: "",                                  // Plan Básico · US$ 7 (falta el link)
+  basico: "https://pay.kiwify.com/cujQlPN",     // Plan Básico · US$ 7
   completo: "https://pay.kiwify.com/fbQIJ5o"   // Plan Completo · US$ 12
 };
 
