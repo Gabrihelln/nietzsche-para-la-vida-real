@@ -53,16 +53,13 @@ const bonus=[
   {img:'bonus-3',v:5,t:'Glosario Ilustrado de Nietzsche',short:'Glosario Ilustrado',
    d:'Superhombre, amor fati, eterno retorno, nihilismo y 16 términos más, cada uno con dibujo, ejemplo del día a día y el error más común.',
    c:['20 términos de la A a la Z','Un dibujo por concepto','Mapa de cómo se conectan las ideas']},
-  {img:'bonus-4',v:7,t:'El Mapa de las Creencias',short:'El Mapa de las Creencias',
-   d:'Un ejercicio en 4 etapas para descubrir de dónde vienen las ideas que mandan en tu vida y decidir cuáles se quedan contigo.',
-   c:['4 etapas: levantar, rastrear, pesar y decidir','48 creencias comunes en 6 áreas','Ejemplo resuelto paso a paso']}
 ];
 const faq=[
   ['¿Por qué libro empiezo?','Por el tema que más te pesa ahora. Si el trabajo perdió sentido, abre el Volumen 1. Si tu cabeza vive en la opinión de los demás, el Volumen 3. Cada libro se puede leer por separado.'],
   ['¿El material es físico o digital? ¿Puedo leerlo en el celular?','Es 100% digital. Los libros son PDF para leer en el celular, la tablet o la computadora, y también puedes imprimir las páginas del cuaderno para llenarlas a mano.'],
   ['¿Necesito haber leído filosofía?','No. Los libros están hechos para quien nunca leyó a Nietzsche. Cada volumen explica el contexto, y el Glosario Ilustrado del Plan Completo explica los términos más difíciles.'],
   ['¿Son traducciones de las obras de Nietzsche?','No. Son guías contemporáneas escritas en español, con su historia, las ideas explicadas y ejercicios para la vida de hoy. Las citas son fragmentos cortos, siempre con la obra de origen.'],
-  ['¿Cuál es la diferencia entre el Plan Básico y el Plan Completo?','El Plan Básico tiene los 6 libros ilustrados. El Plan Completo suma 5 bonos: el Cuaderno “Llega a ser quien eres” de 42 días, el Ritual Matutino, las 50 frases explicadas, el Glosario Ilustrado y el Mapa de las Creencias, por solo US$ 5 más.'],
+  ['¿Cuál es la diferencia entre el Plan Básico y el Plan Completo?','El Plan Básico tiene los 6 libros ilustrados. El Plan Completo suma 4 bonos: el Cuaderno “Llega a ser quien eres” de 42 días, el Ritual Matutino, las 50 frases explicadas y el Glosario Ilustrado, por solo US$ 5 más.'],
   ['¿Cómo recibo el material?','En cuanto se confirma el pago, el acceso llega al correo que pusiste en la compra. El precio está en dólares y tu banco hace la conversión a tu moneda.'],
   ['¿Puedo comprar desde mi país?','Sí. Funciona desde cualquier país de América Latina, con tarjeta de crédito o débito.'],
   ['¿Cómo funciona la garantía?','Tienes 7 días para conocer el material. Si no te gusta, solo pide el reembolso por correo dentro de ese plazo y te devolvemos todo el dinero.']];
